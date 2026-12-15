@@ -1,4 +1,4 @@
-IRON / LOG v0.1 – Testversion
-Alle Dateien in ein GitHub-Repository hochladen (nicht den übergeordneten Ordner). Settings > Pages > Deploy from a branch > main / root. HTTPS-Adresse in Chrome auf Android öffnen und installieren. Offline erst nach erfolgreichem Erstaufruf. Daten bleiben im Browserprofil; regelmäßig JSON-Backup exportieren. Keine persönlichen Daten ins Repository hochladen.
-Lokal: python3 -m http.server 8000 im App-Ordner, dann http://localhost:8000 öffnen.
-Gewichtsschritte und Einheiten vor dem Training prüfen. Standard 2,5 kg ist Platzhalter. Zeit zwischen Eingaben ist keine exakte Satzpause. Planeditor: JSON plus einfache Parameterfelder. Kein Health Connect, Beurer-Import, Swipe, vollständiges Analytics oder nachträgliche Workout-Korrektur in dieser Version. Browser-/Android-Praxistest steht aus.
+IRON / LOG v0.3 — development preview, NOT production release.
+Open index.html locally for a preliminary UI test (browser must allow local files). Do not upload over your current GitHub Pages installation yet. Existing v0.2 storage key is retained; v0.3 uses a separate key and imports legacy entries without converting ambiguous loads.
+Verified: JS syntax, 295 unique exercise IDs, alias resolution, Node VM tests for swap, sets, persistence, progression, unilateral, export rows, synthetic migration. Browser navigation was blocked by the test environment; PWA/offline, real-device UI, real backup migration remain unverified.
+Outstanding: complete performance comparisons, extra-plate progression, exact total-load calculations, dedicated duration/distance exercise UI, editable session timestamps, advanced Data Lab, optional readiness fields, richer body measurements, and browser validation. Do not treat as final release.
